@@ -1,0 +1,8 @@
+feature_set,k,cv_gini,cv_gini_std
+application data only,,0.4782,0.0369
+bureau data only,,0.4946,0.0493
+top 15 consensus,15.0,0.5199,0.0455
+top 25 consensus,25.0,0.5631,0.0359
+top 40 consensus,40.0,0.6015,0.0318
+top 60 consensus,60.0,0.6135,0.0468
+all features,,0.6123,0.0459

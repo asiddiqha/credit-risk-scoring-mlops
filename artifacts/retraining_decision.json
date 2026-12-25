@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-12-25T09:50:04.697166+00:00",
+  "batch": "current_batch.csv",
+  "triggered": true,
+  "reasons": [
+    "decline share moved from 5.1% to 7.8%"
+  ],
+  "drift_summary": {
+    "batch": "current_batch.csv",
+    "score_psi": 0.1124,
+    "mean_score_reference": 625,
+    "mean_score_current": 615,
+    "decision_mix_reference": {
+      "approve": 0.8497,
+      "refer": 0.099,
+      "decline": 0.0513
+    },
+    "decision_mix_current": {
+      "approve": 0.7397,
+      "refer": 0.182,
+      "decline": 0.0783
+    },
+    "features_checked": 105,
+    "features_drifted": 14,
+    "share_drifted": 0.1333,
+    "top_drifted": [
+      {
+        "feature": "card_utilisation",
+        "psi": 3.003
+      },
+      {
+        "feature": "feature_1",
+        "psi": 1.3646
+      },
+      {
+        "feature": "enq_last_30d",
+        "psi": 1.3187
+      },
+      {
+        "feature": "enq_last_90d",
+        "psi": 0.8035
+      },
+      {
+        "feature": "enq_personal_loan_last_365d",
+        "psi": 0.7436
+      },
+      {
+        "feature": "enq_n",
+        "psi": 0.7371
+      }
+    ],
+    "evidently_drifted_columns": 15,
+    "evidently_share": 0.19480519480519481,
+    "reference_rows": 3000,
+    "current_rows": 3000,
+    "interpretation": "PSI < 0.10 stable, 0.10-0.25 monitor, > 0.25 significant shift (score); feature PSI > 0.20 counts as drifted."
+  },
+  "action": "retrained_and_registered",
+  "selected_model": "lightgbm_tuned",
+  "new_version": 2,
+  "promoted_to_production": true,
+  "production_version": 2,
+  "note": "Outcomes for the new batch are not known yet (a customer needs months to reach 30+ DPD), so the retrain refreshes the model on all labelled history and the gate only promotes it if cross-validated Gini holds. In production the retrain would wait for matured labels."
+}

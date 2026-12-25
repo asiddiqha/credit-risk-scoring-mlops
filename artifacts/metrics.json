@@ -1,0 +1,89 @@
+{
+  "data_source": "synthetic",
+  "selected_model": "lightgbm_tuned",
+  "selection_metric": "5-fold CV Gini on the development window",
+  "development": {
+    "rows": 16155,
+    "bad_rate": 0.0413,
+    "window": "2015-04 to 2015-10"
+  },
+  "cv": {
+    "gini": 0.6296,
+    "roc_auc": 0.8148,
+    "ks": 0.4731,
+    "pr_auc": 0.2156,
+    "brier": 0.03614,
+    "bad_rate": 0.0413,
+    "n": 16155,
+    "cv_gini_mean_of_folds": 0.6309,
+    "cv_gini_fold_std": 0.0295
+  },
+  "oot": {
+    "gini": 0.7227,
+    "roc_auc": 0.8614,
+    "ks": 0.5759,
+    "pr_auc": 0.3082,
+    "brier": 0.0358,
+    "bad_rate": 0.0434,
+    "n": 7741
+  },
+  "oot_gini_95ci": [
+    0.6843,
+    0.7615
+  ],
+  "benchmark_gini": 0.379,
+  "oot_ks": 0.5759,
+  "rank_order_breaks": 1,
+  "top_decile_bad_rate": 0.239,
+  "bottom_decile_bad_rate": 0.0013,
+  "top3_decile_bad_capture": 0.8333,
+  "score_psi_dev_vs_oot": 0.0104,
+  "band_cutoffs": {
+    "decline_below": 563,
+    "refer_below": 593
+  },
+  "bands_oot": [
+    {
+      "decision": "approve",
+      "customers": 5273,
+      "bads": 52,
+      "bad_rate": 0.009861558884885265,
+      "share": 0.6811781423588683,
+      "bad_capture": 0.15476190476190477
+    },
+    {
+      "decision": "refer",
+      "customers": 1619,
+      "bads": 90,
+      "bad_rate": 0.055589870290302656,
+      "share": 0.20914610515437282,
+      "bad_capture": 0.26785714285714285
+    },
+    {
+      "decision": "decline",
+      "customers": 849,
+      "bads": 194,
+      "bad_rate": 0.22850412249705537,
+      "share": 0.10967575248675882,
+      "bad_capture": 0.5773809523809523
+    }
+  ],
+  "woe_scorecard_oot": {
+    "gini": 0.6276,
+    "roc_auc": 0.8138,
+    "ks": 0.4778,
+    "pr_auc": 0.2129,
+    "brier": 0.03769,
+    "bad_rate": 0.0434,
+    "n": 7741
+  },
+  "registered_version": 2,
+  "promoted_to_production": true,
+  "previous_production_version": 1,
+  "production_alias_version": 2,
+  "score_scaling": {
+    "base": 600,
+    "base_odds": 50,
+    "pdo": 20
+  }
+}

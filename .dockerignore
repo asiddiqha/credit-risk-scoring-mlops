@@ -1,0 +1,9 @@
+.venv
+data
+mlruns
+mlflow*.db
+artifacts_real
+notebooks
+screenshots
+__pycache__
+*.pdf

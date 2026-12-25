@@ -1,0 +1,50 @@
+{
+  "batch": "current_batch_stable.csv",
+  "score_psi": 0.0123,
+  "mean_score_reference": 625,
+  "mean_score_current": 625,
+  "decision_mix_reference": {
+    "approve": 0.8497,
+    "refer": 0.099,
+    "decline": 0.0513
+  },
+  "decision_mix_current": {
+    "approve": 0.837,
+    "refer": 0.12,
+    "decline": 0.043
+  },
+  "features_checked": 105,
+  "features_drifted": 0,
+  "share_drifted": 0.0,
+  "top_drifted": [
+    {
+      "feature": "feature_48",
+      "psi": 0.0549
+    },
+    {
+      "feature": "feature_44_zone",
+      "psi": 0.0233
+    },
+    {
+      "feature": "feature_29_zone",
+      "psi": 0.0231
+    },
+    {
+      "feature": "feature_66_zone",
+      "psi": 0.022
+    },
+    {
+      "feature": "feature_28",
+      "psi": 0.017
+    },
+    {
+      "feature": "feature_16",
+      "psi": 0.0155
+    }
+  ],
+  "evidently_drifted_columns": 1,
+  "evidently_share": 0.012987012987012988,
+  "reference_rows": 3000,
+  "current_rows": 3000,
+  "interpretation": "PSI < 0.10 stable, 0.10-0.25 monitor, > 0.25 significant shift (score); feature PSI > 0.20 counts as drifted."
+}

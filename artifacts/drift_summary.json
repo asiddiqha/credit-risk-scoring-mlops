@@ -1,0 +1,50 @@
+{
+  "batch": "current_batch.csv",
+  "score_psi": 0.1124,
+  "mean_score_reference": 625,
+  "mean_score_current": 615,
+  "decision_mix_reference": {
+    "approve": 0.8497,
+    "refer": 0.099,
+    "decline": 0.0513
+  },
+  "decision_mix_current": {
+    "approve": 0.7397,
+    "refer": 0.182,
+    "decline": 0.0783
+  },
+  "features_checked": 105,
+  "features_drifted": 14,
+  "share_drifted": 0.1333,
+  "top_drifted": [
+    {
+      "feature": "card_utilisation",
+      "psi": 3.003
+    },
+    {
+      "feature": "feature_1",
+      "psi": 1.3646
+    },
+    {
+      "feature": "enq_last_30d",
+      "psi": 1.3187
+    },
+    {
+      "feature": "enq_last_90d",
+      "psi": 0.8035
+    },
+    {
+      "feature": "enq_personal_loan_last_365d",
+      "psi": 0.7436
+    },
+    {
+      "feature": "enq_n",
+      "psi": 0.7371
+    }
+  ],
+  "evidently_drifted_columns": 15,
+  "evidently_share": 0.19480519480519481,
+  "reference_rows": 3000,
+  "current_rows": 3000,
+  "interpretation": "PSI < 0.10 stable, 0.10-0.25 monitor, > 0.25 significant shift (score); feature PSI > 0.20 counts as drifted."
+}

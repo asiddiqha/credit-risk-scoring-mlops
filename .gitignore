@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.claude/
+.agents/
+# Real data and everything derived from it stay local (the demographics contain personal data)
+data/raw/
+data/processed_real/
+artifacts_real/
+mlflow_real.db
+mlruns/
+data/processed/
+artifacts/predictions.log
