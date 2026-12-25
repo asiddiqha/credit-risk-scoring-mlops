@@ -87,6 +87,12 @@ The brief said the application data was anonymised because the columns were rena
 |---|---|
 | ![swagger endpoints](screenshots/swagger_endpoints.png) | ![swagger score](screenshots/swagger_score.png) |
 
+### GitHub Actions CI
+
+Every push runs the tests on the synthetic data, then builds the Docker image and scores a demo customer inside the container.
+
+![GitHub Actions CI](screenshots/github_actions_ci.png)
+
 Screenshots show the model trained on the real data; the demo customers in the app are synthetic.
 
 ## Repository layout
